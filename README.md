@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/jitin84/DSA-C-/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/jitin84/DSA-C-/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/jitin84/DSA-C-/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/jitin84/DSA-C-/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/jitin84/DSA-C-/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/jitin84/DSA-C-/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/jitin84/DSA-C-/tree/master/0088-merge-sorted-array) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/jitin84/DSA-C-/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/jitin84/DSA-C-/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/jitin84/DSA-C-/tree/master/0041-first-missing-positive) |
+| [0073-set-matrix-zeroes](https://github.com/jitin84/DSA-C-/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/jitin84/DSA-C-/tree/master/0076-minimum-window-substring) |
 | [0202-happy-number](https://github.com/jitin84/DSA-C-/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/jitin84/DSA-C-/tree/master/0268-missing-number) |
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/jitin84/DSA-C-/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/jitin84/DSA-C-/tree/master/0037-sudoku-solver) |
 | [0063-unique-paths-ii](https://github.com/jitin84/DSA-C-/tree/master/0063-unique-paths-ii) |
+| [0073-set-matrix-zeroes](https://github.com/jitin84/DSA-C-/tree/master/0073-set-matrix-zeroes) |
 ## Algorithm X
 |  |
 | ------- |
