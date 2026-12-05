@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/jitin84/DSA-C-/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/jitin84/DSA-C-/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/jitin84/DSA-C-/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/jitin84/DSA-C-/tree/master/0049-group-anagrams) |
 | [0057-insert-interval](https://github.com/jitin84/DSA-C-/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/jitin84/DSA-C-/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/jitin84/DSA-C-/tree/master/0066-plus-one) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/jitin84/DSA-C-/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/jitin84/DSA-C-/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/jitin84/DSA-C-/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/jitin84/DSA-C-/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/jitin84/DSA-C-/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/jitin84/DSA-C-/tree/master/0076-minimum-window-substring) |
 | [0202-happy-number](https://github.com/jitin84/DSA-C-/tree/master/0202-happy-number) |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/jitin84/DSA-C-/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/jitin84/DSA-C-/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/jitin84/DSA-C-/tree/master/0043-multiply-strings) |
+| [0049-group-anagrams](https://github.com/jitin84/DSA-C-/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/jitin84/DSA-C-/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/jitin84/DSA-C-/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/jitin84/DSA-C-/tree/master/0067-add-binary) |
@@ -253,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/jitin84/DSA-C-/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/jitin84/DSA-C-/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/jitin84/DSA-C-/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/jitin84/DSA-C-/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/jitin84/DSA-C-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/jitin84/DSA-C-/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/jitin84/DSA-C-/tree/master/0268-missing-number) |
