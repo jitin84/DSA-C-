@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/jitin84/DSA-C-/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/jitin84/DSA-C-/tree/master/0076-minimum-window-substring) |
 | [0126-word-ladder-ii](https://github.com/jitin84/DSA-C-/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/jitin84/DSA-C-/tree/master/0127-word-ladder) |
 | [0202-happy-number](https://github.com/jitin84/DSA-C-/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/jitin84/DSA-C-/tree/master/0268-missing-number) |
 ## Math
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/jitin84/DSA-C-/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/jitin84/DSA-C-/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/jitin84/DSA-C-/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/jitin84/DSA-C-/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/jitin84/DSA-C-/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/jitin84/DSA-C-/tree/master/0132-palindrome-partitioning-ii) |
 | [0224-basic-calculator](https://github.com/jitin84/DSA-C-/tree/master/0224-basic-calculator) |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0126-word-ladder-ii](https://github.com/jitin84/DSA-C-/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/jitin84/DSA-C-/tree/master/0127-word-ladder) |
 | [0279-perfect-squares](https://github.com/jitin84/DSA-C-/tree/master/0279-perfect-squares) |
 ## Knapsack Problem
 |  |
@@ -321,4 +324,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0126-word-ladder-ii](https://github.com/jitin84/DSA-C-/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/jitin84/DSA-C-/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
