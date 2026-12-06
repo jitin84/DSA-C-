@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/jitin84/DSA-C-/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/jitin84/DSA-C-/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/jitin84/DSA-C-/tree/master/0076-minimum-window-substring) |
+| [0126-word-ladder-ii](https://github.com/jitin84/DSA-C-/tree/master/0126-word-ladder-ii) |
 | [0202-happy-number](https://github.com/jitin84/DSA-C-/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/jitin84/DSA-C-/tree/master/0268-missing-number) |
 ## Math
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/jitin84/DSA-C-/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/jitin84/DSA-C-/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/jitin84/DSA-C-/tree/master/0125-valid-palindrome) |
+| [0126-word-ladder-ii](https://github.com/jitin84/DSA-C-/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/jitin84/DSA-C-/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/jitin84/DSA-C-/tree/master/0132-palindrome-partitioning-ii) |
 | [0224-basic-calculator](https://github.com/jitin84/DSA-C-/tree/master/0224-basic-calculator) |
@@ -219,10 +221,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/jitin84/DSA-C-/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/jitin84/DSA-C-/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/jitin84/DSA-C-/tree/master/0090-subsets-ii) |
+| [0126-word-ladder-ii](https://github.com/jitin84/DSA-C-/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/jitin84/DSA-C-/tree/master/0131-palindrome-partitioning) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/jitin84/DSA-C-/tree/master/0126-word-ladder-ii) |
 | [0279-perfect-squares](https://github.com/jitin84/DSA-C-/tree/master/0279-perfect-squares) |
 ## Knapsack Problem
 |  |
@@ -313,4 +317,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/jitin84/DSA-C-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0126-word-ladder-ii](https://github.com/jitin84/DSA-C-/tree/master/0126-word-ladder-ii) |
 <!---LeetCode Topics End-->
