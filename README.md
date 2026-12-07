@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/jitin84/DSA-C-/tree/master/0049-group-anagrams) |
 | [0057-insert-interval](https://github.com/jitin84/DSA-C-/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/jitin84/DSA-C-/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/jitin84/DSA-C-/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/jitin84/DSA-C-/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/jitin84/DSA-C-/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/jitin84/DSA-C-/tree/master/0075-sort-colors) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/jitin84/DSA-C-/tree/master/0010-regular-expression-matching) |
 | [0062-unique-paths](https://github.com/jitin84/DSA-C-/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/jitin84/DSA-C-/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/jitin84/DSA-C-/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/jitin84/DSA-C-/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/jitin84/DSA-C-/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/jitin84/DSA-C-/tree/master/0091-decode-ways) |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/jitin84/DSA-C-/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/jitin84/DSA-C-/tree/master/0037-sudoku-solver) |
 | [0063-unique-paths-ii](https://github.com/jitin84/DSA-C-/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/jitin84/DSA-C-/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/jitin84/DSA-C-/tree/master/0073-set-matrix-zeroes) |
 ## Algorithm X
 |  |
