@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/jitin84/DSA-C-/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/jitin84/DSA-C-/tree/master/0023-merge-k-sorted-lists) |
 | [0190-reverse-bits](https://github.com/jitin84/DSA-C-/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/jitin84/DSA-C-/tree/master/0191-number-of-1-bits) |
 ## Union-Find
@@ -335,4 +336,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0126-word-ladder-ii](https://github.com/jitin84/DSA-C-/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/jitin84/DSA-C-/tree/master/0127-word-ladder) |
+## Linked List
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/jitin84/DSA-C-/tree/master/0023-merge-k-sorted-lists) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/jitin84/DSA-C-/tree/master/0023-merge-k-sorted-lists) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/jitin84/DSA-C-/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/jitin84/DSA-C-/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
