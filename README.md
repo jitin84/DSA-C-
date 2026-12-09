@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/jitin84/DSA-C-/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/jitin84/DSA-C-/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/jitin84/DSA-C-/tree/master/0089-gray-code) |
+| [0096-unique-binary-search-trees](https://github.com/jitin84/DSA-C-/tree/master/0096-unique-binary-search-trees) |
 | [0168-excel-sheet-column-title](https://github.com/jitin84/DSA-C-/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/jitin84/DSA-C-/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/jitin84/DSA-C-/tree/master/0202-happy-number) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/jitin84/DSA-C-/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/jitin84/DSA-C-/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/jitin84/DSA-C-/tree/master/0091-decode-ways) |
+| [0096-unique-binary-search-trees](https://github.com/jitin84/DSA-C-/tree/master/0096-unique-binary-search-trees) |
 | [0119-pascals-triangle-ii](https://github.com/jitin84/DSA-C-/tree/master/0119-pascals-triangle-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/jitin84/DSA-C-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/jitin84/DSA-C-/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
@@ -356,4 +358,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/jitin84/DSA-C-/tree/master/0023-merge-k-sorted-lists) |
+## Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/jitin84/DSA-C-/tree/master/0096-unique-binary-search-trees) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/jitin84/DSA-C-/tree/master/0096-unique-binary-search-trees) |
+## Binary Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/jitin84/DSA-C-/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->
