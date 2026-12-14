@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/jitin84/DSA-C-/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/jitin84/DSA-C-/tree/master/0279-perfect-squares) |
 | [0326-power-of-three](https://github.com/jitin84/DSA-C-/tree/master/0326-power-of-three) |
+| [0367-valid-perfect-square](https://github.com/jitin84/DSA-C-/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/jitin84/DSA-C-/tree/master/0371-sum-of-two-integers) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/jitin84/DSA-C-/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/jitin84/DSA-C-/tree/master/0412-fizz-buzz) |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/jitin84/DSA-C-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0268-missing-number](https://github.com/jitin84/DSA-C-/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/jitin84/DSA-C-/tree/master/0367-valid-perfect-square) |
 | [0483-smallest-good-base](https://github.com/jitin84/DSA-C-/tree/master/0483-smallest-good-base) |
 ## Sorting
 |  |
