@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/jitin84/DSA-C-/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/jitin84/DSA-C-/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/jitin84/DSA-C-/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/jitin84/DSA-C-/tree/master/0051-n-queens) |
 | [0057-insert-interval](https://github.com/jitin84/DSA-C-/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/jitin84/DSA-C-/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/jitin84/DSA-C-/tree/master/0064-minimum-path-sum) |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/jitin84/DSA-C-/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/jitin84/DSA-C-/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/jitin84/DSA-C-/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/jitin84/DSA-C-/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/jitin84/DSA-C-/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/jitin84/DSA-C-/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/jitin84/DSA-C-/tree/master/0090-subsets-ii) |
@@ -337,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/jitin84/DSA-C-/tree/master/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/jitin84/DSA-C-/tree/master/0051-n-queens) |
 ## Dancing Links
 |  |
 | ------- |
