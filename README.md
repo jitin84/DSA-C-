@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/jitin84/DSA-C-/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/jitin84/DSA-C-/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/jitin84/DSA-C-/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0523-continuous-subarray-sum](https://github.com/jitin84/DSA-C-/tree/master/0523-continuous-subarray-sum) |
 | [0990-satisfiability-of-equality-equations](https://github.com/jitin84/DSA-C-/tree/master/0990-satisfiability-of-equality-equations) |
 ## Hash Table
 |  |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/jitin84/DSA-C-/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/jitin84/DSA-C-/tree/master/0268-missing-number) |
 | [0519-random-flip-matrix](https://github.com/jitin84/DSA-C-/tree/master/0519-random-flip-matrix) |
+| [0523-continuous-subarray-sum](https://github.com/jitin84/DSA-C-/tree/master/0523-continuous-subarray-sum) |
 ## Math
 |  |
 | ------- |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/jitin84/DSA-C-/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/jitin84/DSA-C-/tree/master/0509-fibonacci-number) |
 | [0519-random-flip-matrix](https://github.com/jitin84/DSA-C-/tree/master/0519-random-flip-matrix) |
+| [0523-continuous-subarray-sum](https://github.com/jitin84/DSA-C-/tree/master/0523-continuous-subarray-sum) |
 | [2119-a-number-after-a-double-reversal](https://github.com/jitin84/DSA-C-/tree/master/2119-a-number-after-a-double-reversal) |
 ## String
 |  |
@@ -427,4 +430,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0519-random-flip-matrix](https://github.com/jitin84/DSA-C-/tree/master/0519-random-flip-matrix) |
+## Prefix Sum
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/jitin84/DSA-C-/tree/master/0523-continuous-subarray-sum) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/jitin84/DSA-C-/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
