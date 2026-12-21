@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/jitin84/DSA-C-/tree/master/0149-max-points-on-a-line) |
 | [0202-happy-number](https://github.com/jitin84/DSA-C-/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/jitin84/DSA-C-/tree/master/0268-missing-number) |
+| [0519-random-flip-matrix](https://github.com/jitin84/DSA-C-/tree/master/0519-random-flip-matrix) |
 ## Math
 |  |
 | ------- |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0483-smallest-good-base](https://github.com/jitin84/DSA-C-/tree/master/0483-smallest-good-base) |
 | [0507-perfect-number](https://github.com/jitin84/DSA-C-/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/jitin84/DSA-C-/tree/master/0509-fibonacci-number) |
+| [0519-random-flip-matrix](https://github.com/jitin84/DSA-C-/tree/master/0519-random-flip-matrix) |
 | [2119-a-number-after-a-double-reversal](https://github.com/jitin84/DSA-C-/tree/master/2119-a-number-after-a-double-reversal) |
 ## String
 |  |
@@ -417,4 +419,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/jitin84/DSA-C-/tree/master/0149-max-points-on-a-line) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0519-random-flip-matrix](https://github.com/jitin84/DSA-C-/tree/master/0519-random-flip-matrix) |
+## Randomized
+|  |
+| ------- |
+| [0519-random-flip-matrix](https://github.com/jitin84/DSA-C-/tree/master/0519-random-flip-matrix) |
 <!---LeetCode Topics End-->
