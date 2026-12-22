@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/jitin84/DSA-C-/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/jitin84/DSA-C-/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/jitin84/DSA-C-/tree/master/0371-sum-of-two-integers) |
+| [0390-elimination-game](https://github.com/jitin84/DSA-C-/tree/master/0390-elimination-game) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/jitin84/DSA-C-/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/jitin84/DSA-C-/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/jitin84/DSA-C-/tree/master/0415-add-strings) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/jitin84/DSA-C-/tree/master/0241-different-ways-to-add-parentheses) |
 | [0326-power-of-three](https://github.com/jitin84/DSA-C-/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/jitin84/DSA-C-/tree/master/0342-power-of-four) |
+| [0390-elimination-game](https://github.com/jitin84/DSA-C-/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/jitin84/DSA-C-/tree/master/0509-fibonacci-number) |
 ## Divide and Conquer
 |  |
