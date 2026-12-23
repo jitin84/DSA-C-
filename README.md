@@ -277,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/jitin84/DSA-C-/tree/master/0112-path-sum) |
 | [0126-word-ladder-ii](https://github.com/jitin84/DSA-C-/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/jitin84/DSA-C-/tree/master/0127-word-ladder) |
 | [0279-perfect-squares](https://github.com/jitin84/DSA-C-/tree/master/0279-perfect-squares) |
@@ -404,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/jitin84/DSA-C-/tree/master/0096-unique-binary-search-trees) |
+| [0112-path-sum](https://github.com/jitin84/DSA-C-/tree/master/0112-path-sum) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -412,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/jitin84/DSA-C-/tree/master/0096-unique-binary-search-trees) |
+| [0112-path-sum](https://github.com/jitin84/DSA-C-/tree/master/0112-path-sum) |
 ## Geometry
 |  |
 | ------- |
@@ -440,4 +443,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/jitin84/DSA-C-/tree/master/0523-continuous-subarray-sum) |
+## Depth-First Search
+|  |
+| ------- |
+| [0112-path-sum](https://github.com/jitin84/DSA-C-/tree/master/0112-path-sum) |
 <!---LeetCode Topics End-->
