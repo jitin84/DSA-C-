@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/jitin84/DSA-C-/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/jitin84/DSA-C-/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/jitin84/DSA-C-/tree/master/0371-sum-of-two-integers) |
+| [0372-super-pow](https://github.com/jitin84/DSA-C-/tree/master/0372-super-pow) |
 | [0390-elimination-game](https://github.com/jitin84/DSA-C-/tree/master/0390-elimination-game) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/jitin84/DSA-C-/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/jitin84/DSA-C-/tree/master/0412-fizz-buzz) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/jitin84/DSA-C-/tree/master/0023-merge-k-sorted-lists) |
 | [0190-reverse-bits](https://github.com/jitin84/DSA-C-/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/jitin84/DSA-C-/tree/master/0191-number-of-1-bits) |
+| [0372-super-pow](https://github.com/jitin84/DSA-C-/tree/master/0372-super-pow) |
 ## Union-Find
 |  |
 | ------- |
@@ -450,4 +452,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/jitin84/DSA-C-/tree/master/0112-path-sum) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/jitin84/DSA-C-/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/jitin84/DSA-C-/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
