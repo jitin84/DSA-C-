@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/jitin84/DSA-C-/tree/master/0127-word-ladder) |
 | [0149-max-points-on-a-line](https://github.com/jitin84/DSA-C-/tree/master/0149-max-points-on-a-line) |
 | [0202-happy-number](https://github.com/jitin84/DSA-C-/tree/master/0202-happy-number) |
+| [0205-isomorphic-strings](https://github.com/jitin84/DSA-C-/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/jitin84/DSA-C-/tree/master/0268-missing-number) |
 | [0519-random-flip-matrix](https://github.com/jitin84/DSA-C-/tree/master/0519-random-flip-matrix) |
 | [0523-continuous-subarray-sum](https://github.com/jitin84/DSA-C-/tree/master/0523-continuous-subarray-sum) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0132-palindrome-partitioning-ii](https://github.com/jitin84/DSA-C-/tree/master/0132-palindrome-partitioning-ii) |
 | [0168-excel-sheet-column-title](https://github.com/jitin84/DSA-C-/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/jitin84/DSA-C-/tree/master/0171-excel-sheet-column-number) |
+| [0205-isomorphic-strings](https://github.com/jitin84/DSA-C-/tree/master/0205-isomorphic-strings) |
 | [0224-basic-calculator](https://github.com/jitin84/DSA-C-/tree/master/0224-basic-calculator) |
 | [0241-different-ways-to-add-parentheses](https://github.com/jitin84/DSA-C-/tree/master/0241-different-ways-to-add-parentheses) |
 | [0344-reverse-string](https://github.com/jitin84/DSA-C-/tree/master/0344-reverse-string) |
