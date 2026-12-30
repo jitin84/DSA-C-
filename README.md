@@ -318,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/jitin84/DSA-C-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/jitin84/DSA-C-/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/jitin84/DSA-C-/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/jitin84/DSA-C-/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/jitin84/DSA-C-/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/jitin84/DSA-C-/tree/master/0441-arranging-coins) |
 | [0483-smallest-good-base](https://github.com/jitin84/DSA-C-/tree/master/0483-smallest-good-base) |
@@ -469,4 +470,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/jitin84/DSA-C-/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/jitin84/DSA-C-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
