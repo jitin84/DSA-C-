@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/jitin84/DSA-C-/tree/master/0149-max-points-on-a-line) |
 | [0204-count-primes](https://github.com/jitin84/DSA-C-/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/jitin84/DSA-C-/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/jitin84/DSA-C-/tree/master/0349-intersection-of-two-arrays) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/jitin84/DSA-C-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0523-continuous-subarray-sum](https://github.com/jitin84/DSA-C-/tree/master/0523-continuous-subarray-sum) |
 | [0553-optimal-division](https://github.com/jitin84/DSA-C-/tree/master/0553-optimal-division) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/jitin84/DSA-C-/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/jitin84/DSA-C-/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/jitin84/DSA-C-/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/jitin84/DSA-C-/tree/master/0349-intersection-of-two-arrays) |
 | [0519-random-flip-matrix](https://github.com/jitin84/DSA-C-/tree/master/0519-random-flip-matrix) |
 | [0523-continuous-subarray-sum](https://github.com/jitin84/DSA-C-/tree/master/0523-continuous-subarray-sum) |
 ## Math
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/jitin84/DSA-C-/tree/master/0125-valid-palindrome) |
 | [0202-happy-number](https://github.com/jitin84/DSA-C-/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/jitin84/DSA-C-/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/jitin84/DSA-C-/tree/master/0349-intersection-of-two-arrays) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -319,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/jitin84/DSA-C-/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/jitin84/DSA-C-/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/jitin84/DSA-C-/tree/master/0278-first-bad-version) |
+| [0349-intersection-of-two-arrays](https://github.com/jitin84/DSA-C-/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/jitin84/DSA-C-/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/jitin84/DSA-C-/tree/master/0441-arranging-coins) |
 | [0483-smallest-good-base](https://github.com/jitin84/DSA-C-/tree/master/0483-smallest-good-base) |
@@ -332,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/jitin84/DSA-C-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/jitin84/DSA-C-/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/jitin84/DSA-C-/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/jitin84/DSA-C-/tree/master/0349-intersection-of-two-arrays) |
 ## Combinatorics
 |  |
 | ------- |
