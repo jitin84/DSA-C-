@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/jitin84/DSA-C-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0523-continuous-subarray-sum](https://github.com/jitin84/DSA-C-/tree/master/0523-continuous-subarray-sum) |
 | [0553-optimal-division](https://github.com/jitin84/DSA-C-/tree/master/0553-optimal-division) |
+| [0704-binary-search](https://github.com/jitin84/DSA-C-/tree/master/0704-binary-search) |
 | [0990-satisfiability-of-equality-equations](https://github.com/jitin84/DSA-C-/tree/master/0990-satisfiability-of-equality-equations) |
 ## Hash Table
 |  |
@@ -326,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/jitin84/DSA-C-/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/jitin84/DSA-C-/tree/master/0441-arranging-coins) |
 | [0483-smallest-good-base](https://github.com/jitin84/DSA-C-/tree/master/0483-smallest-good-base) |
+| [0704-binary-search](https://github.com/jitin84/DSA-C-/tree/master/0704-binary-search) |
 ## Sorting
 |  |
 | ------- |
